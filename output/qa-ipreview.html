@@ -105,7 +105,7 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
           Pacote br.gov.saude.ria.fhir#1.0.0 baseado em FHIR 4.0.1.
           Gerado 
   
-    2026-11-25
+    2026-11-30
   
 
           
@@ -132,6 +132,72 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
              
                 Creative Commons 0
          (        <a href="pt-BR/searchform.html">src</a>
+)
+      </li>
+      <li>
+  // fc2a4054-80ef-4804-b481-c474341b0fc4
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRCID10Avaliado-1.0Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRCID10Avaliado-1.0-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // fc2a4054-80ef-4804-b481-c474341b0fc4
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRImunobiologicoAdministrado-3.0Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRImunobiologicoAdministrado-3.0-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // fc2a4054-80ef-4804-b481-c474341b0fc4
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRRegistroImunobiologicoAdministradoRotina-2.0Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-mappings.html">src</a>
 )
       </li>
       <li>
@@ -169,8 +235,8 @@ Guia de Implementação do Registro de Imunobiológico Administrado (RIA) da RND
           Pacote br.gov.saude.ria.fhir#1.0.0 baseado em           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Gerado 
-            <span title="2026-11-25 09:48:00 -0300">
-    2026-11-25
+            <span title="2026-11-30 09:25:00 -0300">
+    2026-11-30
   </span>
 
 
@@ -190,13 +256,26 @@ Guia de Implementação do Registro de Imunobiológico Administrado (RIA) da RND
       </tr>
       <tr>
         <td>
+          <a href="pt-BR/StructureDefinition-BRCID10Avaliado-1.0-definitions.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/conceptdomain">snomed.info</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/conceptdomain">SNOMED CT Concept Domain Binding</a>
+ (sct-concept)
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="pt-BR/StructureDefinition-BRCID10Avaliado-1.0-mappings.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/conceptdomain">snomed.info</a>
         </td>
         <td>
-          <a href="http://snomed.info/conceptdomain" title="http://snomed.info/conceptdomain">SNOMED CT Concept Domain Binding</a>
+          <a href="http://snomed.info/conceptdomain" title="SNOMED CT Concept Domain Binding">SNOMED CT Concept Domain Binding</a>
+          <a name="sct-concept"> </a>
         </td>
       </tr>
       <tr>
@@ -484,6 +563,28 @@ Com essas evidências, o integrador poderá solicitar acesso ao ambiente de prod
         <td>
           <a href="https://mobileapps-prd.saude.gov.br/portal-servicos/files/f3bd659c8c8ae3ee966e575fde27eb58/fb46e2bf9dd140ecfd74424aee49a0a2_jdpiqrqwx.pdf">Link
     para o documento da lista de erros</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="pt-BR/lives.html">web</a>
+        </td>
+        <td>
+          <a href="https://www.youtube.com/watch?v=gpIGEZviYdg">www.youtube.com</a>
+        </td>
+        <td>
+          <a href="https://www.youtube.com/watch?v=gpIGEZviYdg">Live do RIA (05/12/2025)</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="pt-BR/lives.html">web</a>
+        </td>
+        <td>
+          <a href="https://www.youtube.com/watch?v=umdXBnQY0Z0">www.youtube.com</a>
+        </td>
+        <td>
+          <a href="https://www.youtube.com/watch?v=umdXBnQY0Z0">Live do RIA (06/02/2026)</a>
         </td>
       </tr>
       <tr>

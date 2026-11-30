@@ -2,9 +2,9 @@
   <id value="BRImunobiologico" />
   <language value="pt-BR" />
   <url value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRImunobiologico" />
-  <version value="02.16" />
+  <version value="1.41" />
   <name value="BRImunobiologico" />
-  <title value="Imunobiológico (CodeSystem)" />
+  <title value="Imunobiológico" />
   <status value="active" />
   <experimental value="false" />
   <date value="2023-01-12T18:40:15.6103207+00:00" />
@@ -416,7 +416,7 @@
   <concept>
     <code value="30" />
     <display value="FTp" />
-    <definition value="vacina febre tifóide" />
+    <definition value="vacina febre tifóide (polissacarídica)" />
     <property>
       <code value="Name" />
       <valueString value="vacina febre tifóide (polissacarídica)" />
@@ -455,7 +455,7 @@
   <concept>
     <code value="33" />
     <display value="INF3" />
-    <definition value="vacina influenza trivalente" />
+    <definition value="vacina influenza trivalente (fragmentada, inativada)" />
     <designation>
       <language value="en" />
       <value value="Influenza vaccine trivalent" />
@@ -599,7 +599,7 @@
     <property>
       <code value="Name" />
       <valueString
-        value="vacina adsorvida difteria, tétano, pertussis (acelular), hepatite B (recombinante), poliomielite 1, 2 e 3 (inativada), Haemophilus influenzae B (conjugada)" />
+        value="vacina adsorvida difteria, tétano, pertussis (acelular), hepatite B (recombinante), poliomielite 1, 2 e 3 (inativada) e Haemophilus influenzae B (conjugada)" />
     </property>
     <property>
       <code value="Category" />
@@ -699,7 +699,7 @@
   </concept>
   <concept>
     <code value="51" />
-    <display value="Fta" />
+    <display value="FTa" />
     <definition value="vacina febre tifóide (atenuada)" />
     <property>
       <code value="Name" />
@@ -924,6 +924,10 @@
     <display value="HPV2" />
     <definition value="vacina HPV bivalente" />
     <property>
+      <code value="inactive" />
+      <valueBoolean value="true" />
+    </property>
+    <property>
       <code value="Name" />
       <valueString value="vacina papilomavírus humano 16 e 18 (recombinante)" />
     </property>
@@ -973,11 +977,11 @@
   </concept>
   <concept>
     <code value="72" />
-    <display value="INFH1N1-2009" />
-    <definition value="vacina influenza A (H1N1) (inativada, fragmentada)" />
+    <display value="INF3-Gripe Sazonal" />
+    <definition value="vacina influenza trivalente (fragmentada, inativada) Gripe Sazonal" />
     <property>
       <code value="Name" />
-      <valueString value="vacina influenza tipo A (H1N1) (inativada, fragmentada)" />
+      <valueString value="vacina influenza trivalente (fragmentada, inativada)" />
     </property>
     <property>
       <code value="Category" />
@@ -988,6 +992,10 @@
     <code value="73" />
     <display value="SCRV" />
     <definition value="vacina sarampo, caxumba, rubéola e varicela" />
+    <property>
+      <code value="inactive" />
+      <valueBoolean value="true" />
+    </property>
     <property>
       <code value="Name" />
       <valueString value="vacina sarampo, caxumba, rubéola e varicela (atenuada)" />
@@ -1284,6 +1292,10 @@
     <display value="VR" />
     <definition value="vacina raiva" />
     <property>
+      <code value="inactive" />
+      <valueBoolean value="true" />
+    </property>
+    <property>
       <code value="Name" />
       <valueString value="vacina raiva (inativada)" />
     </property>
@@ -1522,7 +1534,7 @@
     </property>
     <property>
       <code value="Name" />
-      <valueString value="Vacina covid-19 bivalente (recombinante)" />
+      <valueString value="vacina covid-19 bivalente (recombinante)" />
     </property>
     <property>
       <code value="Category" />
@@ -1614,7 +1626,7 @@
     <definition value="vacina covid-19-recombinante, Serum/Zalika" />
     <property>
       <code value="Name" />
-      <valueString value="Vacina covid-19 (recombinante)" />
+      <valueString value="vacina covid-19 (recombinante)" />
     </property>
     <property>
       <code value="Category" />
@@ -1697,6 +1709,19 @@
     <property>
       <code value="Category" />
       <valueString value="Diluente" />
+    </property>
+  </concept>
+  <concept>
+    <code value="119" />
+    <display value="CLESROVIMABE" />
+    <definition value="clesrovimabe" />
+    <property>
+      <code value="Name" />
+      <valueString value="clesrovimabe" />
+    </property>
+    <property>
+      <code value="Category" />
+      <valueString value="Anticorpo Monoclonal" />
     </property>
   </concept>
 </CodeSystem>

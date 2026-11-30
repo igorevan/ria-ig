@@ -20,6 +20,7 @@ Abaixo você encontra um material com o fluxo oficial para integração com a RN
 
 ### Roteiro
 
+*  [Lives](lives.md): Lives com orientações técnicas e negociais sobre o RIA. 
 *  [Credenciamento](credenciamento.md): Saiba qual é o processo e requisitos a serem seguidos por um estabelecimento de saúde para a integração com a RNDS. 
 *  [Integração](integracao.md): Define as operações a serem atendidas para integração com a RNDS. 
 *  [Modelo de Informação (RIA-R)](miRiar.md): Define o Modelo de Informação (MI) do RIA-R. 

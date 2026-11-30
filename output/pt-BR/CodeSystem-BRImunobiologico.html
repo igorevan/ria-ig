@@ -8,7 +8,7 @@
 <html xml:lang="pt-BR" xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Imunobiológico (CodeSystem) - Guia de Implementação do Registro de Imunobiológico Administrado (RIA) da RNDS v1.0.0</title>
+    <title>Imunobiológico - Guia de Implementação do Registro de Imunobiológico Administrado (RIA) da RNDS v1.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -48,8 +48,8 @@
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"11.33"}
-    h3,h4,h5,h6{--heading-prefix:"11.33"}</style>
+    <style type="text/css">h2{--heading-prefix:"12.33"}
+    h3,h4,h5,h6{--heading-prefix:"12.33"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -92,9 +92,9 @@
   <li>
     <a href="index.html">Principal</a>
   </li>
-  <!-- <li>
+  <li>
     <a href="lives.html">Lives</a>
-  </li> -->
+  </li>
   <li>
     <a href="credenciamento.html">Credenciamento</a>
   </li>
@@ -171,7 +171,7 @@
     <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Índice</b></a></li><li><a href='artifacts.html'><b>Resumo de Artefatos</b></a></li><li><b>Imunobiológico (CodeSystem)</b></li>
+          <li><a href='toc.html'><b>Índice</b></a></li><li><a href='artifacts.html'><b>Resumo de Artefatos</b></a></li><li><b>Imunobiológico</b></li>
 
           <span style="float: var(--ig-right);">
 
@@ -241,7 +241,7 @@
 
   <a name="root"> </a>
 
-  <h2 id="root">CodeSystem: Imunobiológico (CodeSystem)
+  <h2 id="root">CodeSystem: Imunobiológico
 
   </h2>
 
@@ -505,7 +505,7 @@
 <td></td></tr>
 <tr><td style="white-space:nowrap">30<a name="BRImunobiologico-30"> </a></td>
 <td>FTp</td>
-<td>vacina febre tifóide</td>
+<td>vacina febre tifóide (polissacarídica)</td>
 <td>vacina febre tifóide (polissacarídica)</td>
 <td>Vacina</td>
 <td></td></tr>
@@ -523,7 +523,7 @@
 <td></td></tr>
 <tr><td style="white-space:nowrap">33<a name="BRImunobiologico-33"> </a></td>
 <td>INF3</td>
-<td>vacina influenza trivalente</td>
+<td>vacina influenza trivalente (fragmentada, inativada)</td>
 <td>vacina influenza trivalente (fragmentada, inativada)</td>
 <td>Vacina</td>
 <td></td></tr>
@@ -584,7 +584,7 @@
 <tr><td style="white-space:nowrap">43<a name="BRImunobiologico-43"> </a></td>
 <td>Hexa acelular</td>
 <td>vacina hexa acelular (DTPa/HB/VIP/Hib)</td>
-<td>vacina adsorvida difteria, tétano, pertussis (acelular), hepatite B (recombinante), poliomielite 1, 2 e 3 (inativada), Haemophilus influenzae B (conjugada)</td>
+<td>vacina adsorvida difteria, tétano, pertussis (acelular), hepatite B (recombinante), poliomielite 1, 2 e 3 (inativada) e Haemophilus influenzae B (conjugada)</td>
 <td>Vacina</td>
 <td></td></tr>
 <tr><td style="white-space:nowrap">44<a name="BRImunobiologico-44"> </a></td>
@@ -630,7 +630,7 @@
 <td>Diluente</td>
 <td></td></tr>
 <tr><td style="white-space:nowrap">51<a name="BRImunobiologico-51"> </a></td>
-<td>Fta</td>
+<td>FTa</td>
 <td>vacina febre tifóide (atenuada)</td>
 <td>vacina febre tifóide (atenuada)</td>
 <td>Vacina</td>
@@ -731,12 +731,12 @@
 <td>vacina papilomavírus humano 6, 11, 16 e 18 (recombinante)</td>
 <td>Vacina</td>
 <td></td></tr>
-<tr><td style="white-space:nowrap">68<a name="BRImunobiologico-68"> </a></td>
+<tr style="background-color: #ffeeee"><td style="white-space:nowrap">68<a name="BRImunobiologico-68"> </a></td>
 <td>HPV2</td>
 <td>vacina HPV bivalente</td>
 <td>vacina papilomavírus humano 16 e 18 (recombinante)</td>
 <td>Vacina</td>
-<td></td></tr>
+<td>true</td></tr>
 <tr><td style="white-space:nowrap">69<a name="BRImunobiologico-69"> </a></td>
 <td>SAB</td>
 <td>soro antibotulínico AB (bivalente)</td>
@@ -756,17 +756,17 @@
 <td>Vacina</td>
 <td></td></tr>
 <tr><td style="white-space:nowrap">72<a name="BRImunobiologico-72"> </a></td>
-<td>INFH1N1-2009</td>
-<td>vacina influenza A (H1N1) (inativada, fragmentada)</td>
-<td>vacina influenza tipo A (H1N1) (inativada, fragmentada)</td>
+<td>INF3-Gripe Sazonal</td>
+<td>vacina influenza trivalente (fragmentada, inativada) Gripe Sazonal</td>
+<td>vacina influenza trivalente (fragmentada, inativada)</td>
 <td>Vacina</td>
 <td></td></tr>
-<tr><td style="white-space:nowrap">73<a name="BRImunobiologico-73"> </a></td>
+<tr style="background-color: #ffeeee"><td style="white-space:nowrap">73<a name="BRImunobiologico-73"> </a></td>
 <td>SCRV</td>
 <td>vacina sarampo, caxumba, rubéola e varicela</td>
 <td>vacina sarampo, caxumba, rubéola e varicela (atenuada)</td>
 <td>Vacina</td>
-<td></td></tr>
+<td>true</td></tr>
 <tr><td style="white-space:nowrap">74<a name="BRImunobiologico-74"> </a></td>
 <td>MenACWY</td>
 <td>vacina meningo ACWY</td>
@@ -875,12 +875,12 @@
 <td>diluente para vacina raiva (inativada)</td>
 <td>Diluente</td>
 <td></td></tr>
-<tr><td style="white-space:nowrap">92<a name="BRImunobiologico-92"> </a></td>
+<tr style="background-color: #ffeeee"><td style="white-space:nowrap">92<a name="BRImunobiologico-92"> </a></td>
 <td>VR</td>
 <td>vacina raiva</td>
 <td>vacina raiva (inativada)</td>
 <td>Vacina</td>
-<td></td></tr>
+<td>true</td></tr>
 <tr><td style="white-space:nowrap">93<a name="BRImunobiologico-93"> </a></td>
 <td>HPV9</td>
 <td>vacina HPV nonavalente</td>
@@ -956,7 +956,7 @@
 <tr style="background-color: #ffeeee"><td style="white-space:nowrap">105<a name="BRImunobiologico-105"> </a></td>
 <td>COVID-19-SPIKEVAX BI</td>
 <td>vacina covid-19-RNAm, Moderna (Spikevax) bivalente</td>
-<td>Vacina covid-19 bivalente (recombinante)</td>
+<td>vacina covid-19 bivalente (recombinante)</td>
 <td>Vacina</td>
 <td>true</td></tr>
 <tr><td style="white-space:nowrap">106<a name="BRImunobiologico-106"> </a></td>
@@ -998,7 +998,7 @@
 <tr><td style="white-space:nowrap">112<a name="BRImunobiologico-112"> </a></td>
 <td>COVID-19 SERUM/ZALIKA</td>
 <td>vacina covid-19-recombinante, Serum/Zalika</td>
-<td>Vacina covid-19 (recombinante)</td>
+<td>vacina covid-19 (recombinante)</td>
 <td>Vacina</td>
 <td></td></tr>
 <tr><td style="white-space:nowrap">113<a name="BRImunobiologico-113"> </a></td>
@@ -1036,6 +1036,12 @@
 <td>diluente para vacina meningo ACWY</td>
 <td>diluente para vacina meningocócica ACWY (conjugada)</td>
 <td>Diluente</td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">119<a name="BRImunobiologico-119"> </a></td>
+<td>CLESROVIMABE</td>
+<td>clesrovimabe</td>
+<td>clesrovimabe</td>
+<td>Anticorpo Monoclonal</td>
 <td></td></tr></table><p><b>Ecrãs de idiomas adicionais</b></p>
 <table class="codes" data-fhir="generated"><tr><td><b>Código</b></td><td><b>English (English, en)</b></td><td><b>Spanish (es)</b></td></tr>
 <tr><td>1</td>
@@ -1391,6 +1397,9 @@
 <td></td></tr>
 <tr><td>118</td>
 <td></td>
+<td></td></tr>
+<tr><td>119</td>
+<td></td>
 <td></td></tr></table></div>
 
   <hr/>
@@ -1453,8 +1462,8 @@
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.saude.gov.br">Ministério da Saúde do Brasil</a>.  
           Pacote br.gov.saude.ria.fhir#1.0.0 baseado em <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Gerado 
-  <span title="2026-11-25 09:48:00 -0300">
-    2026-11-25
+  <span title="2026-11-30 09:25:00 -0300">
+    2026-11-30
   </span>
 
           <br/>

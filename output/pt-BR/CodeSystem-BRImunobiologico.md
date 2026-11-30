@@ -1,6 +1,6 @@
-# Imunobiológico (CodeSystem) - Guia de Implementação do Registro de Imunobiológico Administrado (RIA) da RNDS v1.0.0
+# Imunobiológico - Guia de Implementação do Registro de Imunobiológico Administrado (RIA) da RNDS v1.0.0
 
-## CodeSystem: Imunobiológico (CodeSystem) 
+## CodeSystem: Imunobiológico 
 
 Este sistema de códigos é referenciado na definição dos seguintes conjuntos de valores:
 
@@ -22,7 +22,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRImunobiologico",
   "version" : "1.0.0",
   "name" : "BRImunobiologico",
-  "title" : "Imunobiológico (CodeSystem)",
+  "title" : "Imunobiológico",
   "status" : "active",
   "experimental" : false,
   "date" : "2023-01-12T18:40:15.6103207+00:00",
@@ -447,7 +447,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   {
     "code" : "30",
     "display" : "FTp",
-    "definition" : "vacina febre tifóide",
+    "definition" : "vacina febre tifóide (polissacarídica)",
     "property" : [{
       "code" : "Name",
       "valueString" : "vacina febre tifóide (polissacarídica)"
@@ -486,7 +486,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   {
     "code" : "33",
     "display" : "INF3",
-    "definition" : "vacina influenza trivalente",
+    "definition" : "vacina influenza trivalente (fragmentada, inativada)",
     "designation" : [{
       "language" : "en",
       "value" : "Influenza vaccine trivalent"
@@ -627,7 +627,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "definition" : "vacina hexa acelular (DTPa/HB/VIP/Hib)",
     "property" : [{
       "code" : "Name",
-      "valueString" : "vacina adsorvida difteria, tétano, pertussis (acelular), hepatite B (recombinante), poliomielite 1, 2 e 3 (inativada), Haemophilus influenzae B (conjugada)"
+      "valueString" : "vacina adsorvida difteria, tétano, pertussis (acelular), hepatite B (recombinante), poliomielite 1, 2 e 3 (inativada) e Haemophilus influenzae B (conjugada)"
     },
     {
       "code" : "Category",
@@ -727,7 +727,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   },
   {
     "code" : "51",
-    "display" : "Fta",
+    "display" : "FTa",
     "definition" : "vacina febre tifóide (atenuada)",
     "property" : [{
       "code" : "Name",
@@ -951,6 +951,10 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "HPV2",
     "definition" : "vacina HPV bivalente",
     "property" : [{
+      "code" : "inactive",
+      "valueBoolean" : true
+    },
+    {
       "code" : "Name",
       "valueString" : "vacina papilomavírus humano 16 e 18 (recombinante)"
     },
@@ -1000,11 +1004,11 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   },
   {
     "code" : "72",
-    "display" : "INFH1N1-2009",
-    "definition" : "vacina influenza A (H1N1) (inativada, fragmentada)",
+    "display" : "INF3-Gripe Sazonal",
+    "definition" : "vacina influenza trivalente (fragmentada, inativada) Gripe Sazonal",
     "property" : [{
       "code" : "Name",
-      "valueString" : "vacina influenza tipo A (H1N1) (inativada, fragmentada)"
+      "valueString" : "vacina influenza trivalente (fragmentada, inativada)"
     },
     {
       "code" : "Category",
@@ -1016,6 +1020,10 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "SCRV",
     "definition" : "vacina sarampo, caxumba, rubéola e varicela",
     "property" : [{
+      "code" : "inactive",
+      "valueBoolean" : true
+    },
+    {
       "code" : "Name",
       "valueString" : "vacina sarampo, caxumba, rubéola e varicela (atenuada)"
     },
@@ -1311,6 +1319,10 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "VR",
     "definition" : "vacina raiva",
     "property" : [{
+      "code" : "inactive",
+      "valueBoolean" : true
+    },
+    {
       "code" : "Name",
       "valueString" : "vacina raiva (inativada)"
     },
@@ -1549,7 +1561,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     },
     {
       "code" : "Name",
-      "valueString" : "Vacina covid-19 bivalente (recombinante)"
+      "valueString" : "vacina covid-19 bivalente (recombinante)"
     },
     {
       "code" : "Category",
@@ -1640,7 +1652,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "definition" : "vacina covid-19-recombinante, Serum/Zalika",
     "property" : [{
       "code" : "Name",
-      "valueString" : "Vacina covid-19 (recombinante)"
+      "valueString" : "vacina covid-19 (recombinante)"
     },
     {
       "code" : "Category",
@@ -1723,6 +1735,19 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     {
       "code" : "Category",
       "valueString" : "Diluente"
+    }]
+  },
+  {
+    "code" : "119",
+    "display" : "CLESROVIMABE",
+    "definition" : "clesrovimabe",
+    "property" : [{
+      "code" : "Name",
+      "valueString" : "clesrovimabe"
+    },
+    {
+      "code" : "Category",
+      "valueString" : "Anticorpo Monoclonal"
     }]
   }]
 }
