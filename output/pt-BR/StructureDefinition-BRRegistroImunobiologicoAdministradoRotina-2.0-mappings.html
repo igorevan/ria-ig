@@ -27,6 +27,7 @@
   	<!-- Placeholder for child template CSS declarations -->
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -42,7 +43,7 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
@@ -116,8 +117,7 @@
   </li>
 
   <li class="dropdown">
-    <a data-toggle="dropdown" href="artifacts.html" class="dropdown-toggle"> Especificação <b
-        class="caret"></b>
+    <a data-toggle="dropdown" href="artifacts.html" class="dropdown-toggle"> Especificação <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
       <li>
@@ -137,10 +137,7 @@
         <a href="toc.html">Índice</a>
       </li>
       <li>
-        <a target="_blank" href="http://hl7.org/fhir/R4/index.html"> Especificações do FHIR R4 <img
-            src="external.png"
-            style="text-align: baseline" />
-        </a>
+        <a href="https://hl7.org/fhir/R4/index.html">Especificações do FHIR R4</a>
       </li>
       <li>
         <a href="history.html">Histórico de mudanças</a>
@@ -155,6 +152,9 @@
         <a href="suporte.html">Suporte da RNDS</a>
       </li>
     </ul>
+  <li>
+    <a href="https://fhir.saude.gov.br/">IG Base da RNDS</a>
+  </li>
   </li>
 </ul>
             </div>  <!-- /.nav-collapse -->
@@ -305,8 +305,8 @@
 <h3>Mappings to other Structures</h3>
 <p>No Mappings Found</p>
 <h3>Other Mappings</h3>
-<div><fieldset style="border: none; padding: 0; margin: 0 0 4px 0; font-size: 11px; font-family: verdana" id="ctBRRegistroImunobiologicoAdministradoRotina-2.0Mo"><legend style="float: left; padding: 0 6px 0 0; font-weight: bold">Show Mappings:</legend><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-workflow"/> Workflow Pattern</label><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-rim"/> RIM Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-cda"/> CDA (R2)</label><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-fhirdocumentreference"/> FHIR DocumentReference</label><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-w5"/> FiveWs Pattern Mapping</label></fieldset>
-<table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="BRRegistroImunobiologicoAdministradoRotina-2.0Mo" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="O nome lógico do elemento">Nome</a></th><th scope="col" style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/workflow-module.html" title="Workflow Pattern">Workflow Pattern</a><a name="workflow"> </a></th><th scope="col" style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=186" title="RIM Mapping">RIM Mapping</a><a name="rim"> </a></th><th scope="col" style="" data-col="map-cda" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=7" title="CDA (R2)">CDA (R2)</a><a name="cda"> </a></th><th scope="col" style="" data-col="map-fhirdocumentreference" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/documentreference.html" title="FHIR DocumentReference">FHIR DocumentReference</a><a name="fhirdocumentreference"> </a></th><th scope="col" style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/fivews.html" title="FiveWs Pattern Mapping">FiveWs Pattern Mapping</a><a name="w5"> </a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" onLoad="fhirTableInit(this)" style="background-color: inherit"/></a></span></th></tr>
+<div><fieldset data-fhir-ht-col-toggles="true" style="border: none; padding: 0; margin: 0 0 4px 0; font-size: 11px; font-family: verdana" id="ctBRRegistroImunobiologicoAdministradoRotina-2.0Mo"><legend style="float: left; padding: 0 6px 0 0; font-weight: bold">Show Mappings:</legend><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-workflow"/> Workflow Pattern</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-rim"/> RIM Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-cda"/> CDA (R2)</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-fhirdocumentreference"/> FHIR DocumentReference</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-w5"/> FiveWs Pattern Mapping</label></fieldset>
+<table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="BRRegistroImunobiologicoAdministradoRotina-2.0Mo" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="O nome lógico do elemento">Nome</a></th><th scope="col" style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/workflow-module.html" title="Workflow Pattern">Workflow Pattern</a><a name="workflow"> </a></th><th scope="col" style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=186" title="RIM Mapping">RIM Mapping</a><a name="rim"> </a></th><th scope="col" style="" data-col="map-cda" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=7" title="CDA (R2)">CDA (R2)</a><a name="cda"> </a></th><th scope="col" style="" data-col="map-fhirdocumentreference" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/documentreference.html" title="FHIR DocumentReference">FHIR DocumentReference</a><a name="fhirdocumentreference"> </a></th><th scope="col" style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/fivews.html" title="FiveWs Pattern Mapping">FiveWs Pattern Mapping</a><a name="w5"> </a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
 <tr fhir="generated-heirarchy" id="o-a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Recursos" class="hierarchy"/> <a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition" title="Documento que aprepresenta o registro da administração de imunobiológicos na rotina de imunização.">Composition</a><a name="o-Composition"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>Event</div></td>
@@ -430,7 +430,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <div>DocumentReference.status</div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>FiveWs.status</div></td></tr>
-<tr fhir="generated-heirarchy" id="o-ak" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.type" title="Especifica o tipo de documento que está sendo enviado na composição.">type</a><a name="o-Composition.type"> </a></td>
+<tr fhir="generated-heirarchy" id="o-ak" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.type" title="Especifica o tipo de documento que está sendo enviado na composição.">type</a><a name="o-Composition.type"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>Event.code</div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -496,7 +496,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <div>DocumenttReference.category</div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>FiveWs.class</div></td></tr>
-<tr fhir="generated-heirarchy" id="o-am" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Referência a outro recurso" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.subject" title="Informações do indivíduo imunizado">subject</a><a name="o-Composition.subject"> </a></td>
+<tr fhir="generated-heirarchy" id="o-am" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Referência a outro recurso" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.subject" title="Informações do indivíduo imunizado">subject</a><a name="o-Composition.subject"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -553,7 +553,7 @@ The type is the Canonical URL of Resource Definition that is the type this refer
 <div></div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-ame" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / subject / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.subject.identifier" title="Identificação unívoca dos usuários das ações e serviços de saúde, mediante número único válido em todo o território nacional. Poderão ser utilizados para essa identificação o Cartão Nacional de Saúde (CNS) válido ou Cadastro de Pessoa Física (CPF).">identifier</a><a name="o-Composition.subject.identifier"> </a></td>
+<tr fhir="generated-heirarchy" id="o-ame" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / subject / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.subject.identifier" title="Identificação unívoca dos usuários das ações e serviços de saúde, mediante número único válido em todo o território nacional. Poderão ser utilizados para essa identificação o Cartão Nacional de Saúde (CNS) válido ou Cadastro de Pessoa Física (CPF).">identifier</a><a name="o-Composition.subject.identifier"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -685,7 +685,7 @@ The type is the Canonical URL of Resource Definition that is the type this refer
 <div>DocumentReference.content.attachment.date, DocumentReference.created</div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>FiveWs.done[x]</div></td></tr>
-<tr fhir="generated-heirarchy" id="o-ap" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Referência a outro recurso" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.author" title="Identificação única do estabelecimento de saúde, por meio do Cadastro Nacional de Estabelecimentos de Saúde (CNES).">author</a><a name="o-Composition.author"> </a></td>
+<tr fhir="generated-heirarchy" id="o-ap" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Referência a outro recurso" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.author" title="Identificação única do estabelecimento de saúde, por meio do Cadastro Nacional de Estabelecimentos de Saúde (CNES).">author</a><a name="o-Composition.author"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>Event.performer</div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -742,7 +742,7 @@ The type is the Canonical URL of Resource Definition that is the type this refer
 <div></div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-ape" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / author / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.author.identifier" title="An identifier for the target resource. This is used when there is no way to reference the other resource directly, either because the entity it represents is not available through a FHIR server, or because there is no way for the author of the resource to convert a known identifier to an actual location. There is no requirement that a Reference.identifier point to something that is actually exposed as a FHIR instance, but it SHALL point to a business concept that would be expected to be exposed as a FHIR instance, and that instance would need to be of a FHIR resource type allowed by the reference.">identifier</a><a name="o-Composition.author.identifier"> </a></td>
+<tr fhir="generated-heirarchy" id="o-ape" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / author / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.author.identifier" title="An identifier for the target resource. This is used when there is no way to reference the other resource directly, either because the entity it represents is not available through a FHIR server, or because there is no way for the author of the resource to convert a known identifier to an actual location. There is no requirement that a Reference.identifier point to something that is actually exposed as a FHIR instance, but it SHALL point to a business concept that would be expected to be exposed as a FHIR instance, and that instance would need to be of a FHIR resource type allowed by the reference.">identifier</a><a name="o-Composition.author.identifier"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -896,7 +896,7 @@ The type is the Canonical URL of Resource Definition that is the type this refer
 <div>DocumentReference.custodian</div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-au" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.relatesTo" title="Indica uma relação entre esse documento e outro documento (ou composição) existente.">relatesTo</a><a name="o-Composition.relatesTo"> </a></td>
+<tr fhir="generated-heirarchy" id="o-au" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.relatesTo" title="Indica uma relação entre esse documento e outro documento (ou composição) existente.">relatesTo</a><a name="o-Composition.relatesTo"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -975,7 +975,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <div>DocumentReference.event</div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-aw" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.section" title="Referencia todas as seções (profiles/resources) contidos neste documento.">section</a><a name="o-Composition.section"> </a></td>
+<tr fhir="generated-heirarchy" id="o-aw" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.section" title="Referencia todas as seções (profiles/resources) contidos neste documento.">section</a><a name="o-Composition.section"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -1098,7 +1098,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <div></div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-awk" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck011.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Referência a outro recurso" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / section / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.section.entry" title="Representa o imunobiológico administrado.">entry</a><a name="o-Composition.section.entry"> </a></td>
+<tr fhir="generated-heirarchy" id="o-awk" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck011.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Referência a outro recurso" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / section / </span><a href="StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0-definitions.html#Composition.section.entry" title="Representa o imunobiológico administrado.">entry</a><a name="o-Composition.section.entry"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -1199,25 +1199,7 @@ The type is the Canonical URL of Resource Definition that is the type this refer
 <div></div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="6" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legenda para este formato"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentação para este formato</a></td></tr></table><script type="text/javascript">  // c0320517-9016-4ed0-b7b1-a716f39f7f66
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctBRRegistroImunobiologicoAdministradoRotina-2.0Mo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
-</script></div>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="6" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legenda para este formato"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentação para este formato</a></td></tr></table></div>
 
   <!-- insert notes if present -->
   
@@ -1274,8 +1256,8 @@ document.querySelectorAll('#ctBRRegistroImunobiologicoAdministradoRotina-2.0Mo i
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.saude.gov.br">Ministério da Saúde do Brasil</a>.  
           Pacote br.gov.saude.ria.fhir#1.0.0 baseado em <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Gerado 
-  <span title="2026-12-07 10:56:00 -0300">
-    2026-12-07
+  <span title="2026-12-09 14:51:00 -0300">
+    2026-12-09
   </span>
 
           <br/>

@@ -15,7 +15,7 @@
   "title" : "Guia de Implementação do Registro de Imunobiológico Administrado (RIA) da RNDS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-07T10:56:19-03:00",
+  "date" : "2026-12-09T14:51:23-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
@@ -1504,10 +1504,6 @@
     {
       "code" : "path-resource",
       "value" : "fsh-generated/resources"
-    },
-    {
-      "code" : "path-pages",
-      "value" : "template/config"
     },
     {
       "code" : "path-pages",

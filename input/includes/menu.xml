@@ -26,8 +26,7 @@
   </li>
 
   <li class="dropdown">
-    <a data-toggle="dropdown" href="artifacts.html" class="dropdown-toggle"> Especificação <b
-        class="caret"></b>
+    <a data-toggle="dropdown" href="artifacts.html" class="dropdown-toggle"> Especificação <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
       <li>
@@ -47,10 +46,7 @@
         <a href="toc.html">Índice</a>
       </li>
       <li>
-        <a target="_blank" href="{{site.data.fhir.path}}index.html"> Especificações do FHIR R4 <img
-            src="external.png"
-            style="text-align: baseline" />
-        </a>
+        <a href="https://hl7.org/fhir/R4/index.html">Especificações do FHIR R4</a>
       </li>
       <li>
         <a href="history.html">Histórico de mudanças</a>
@@ -65,5 +61,8 @@
         <a href="suporte.html">Suporte da RNDS</a>
       </li>
     </ul>
+  <li>
+    <a href="https://fhir.saude.gov.br/">IG Base da RNDS</a>
+  </li>
   </li>
 </ul>

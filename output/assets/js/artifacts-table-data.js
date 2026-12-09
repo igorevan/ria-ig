@@ -12,11 +12,11 @@ window.artifactsTableData = {
       "headingsNone":  "Nenhum"
     },
     "groupDescriptions": {
-      "-str-profile": "<p>Definem restrições em recursos FHIR para sistemas em conformidade com este guia de implementação.</p>\n"
-      ,"-str-extension": "<p>Definem as restrições dos tipos de dados FHIR para os sistemas que estão em conformidade com este guia de implementação.</p>\n"
-      ,"-term-valueset": "<p>Definem os conjuntos de códigos utilizados pelos sistemas conformes com o presente guia de implementação.</p>\n"
-      ,"-term-codesystem": "<p>Definem os novos sistemas de códigos utilizados pelos sistemas em conformidade com o presente guia de implementação.</p>\n"
-      ,"-ex-example": "<p>Exemplos de instâncias que mostram como poderão ser os dados produzidos e consumidos por sistemas em conformidade com este guia de implementação.</p>\n"
+      "-str-profile": "Definem restrições em recursos FHIR para sistemas em conformidade com este guia de implementação."
+      ,"-str-extension": "Definem as restrições dos tipos de dados FHIR para os sistemas que estão em conformidade com este guia de implementação."
+      ,"-term-valueset": "Definem os conjuntos de códigos utilizados pelos sistemas conformes com o presente guia de implementação."
+      ,"-term-codesystem": "Definem os novos sistemas de códigos utilizados pelos sistemas em conformidade com o presente guia de implementação."
+      ,"-ex-example": "Exemplos de instâncias que mostram como poderão ser os dados produzidos e consumidos por sistemas em conformidade com este guia de implementação."
     },
     "rows": [
       { "p":1, "gid":"-str-profile", "g":"Estruturas: Perfis de recursos", "n":"CID10 Avaliado", "i":"BRCID10Avaliado-1.0", "t":"StructureDefinition", "u":"StructureDefinition-BRCID10Avaliado-1.0.html", "r":"StructureDefinition/BRCID10Avaliado-1.0", "d":"<p>Diagnóstico atribuído pelo profissional de saúde ao indivíduo no contato assistencial.</p>" },

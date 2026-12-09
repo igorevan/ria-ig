@@ -1,10 +1,10 @@
 RIARNDSIG : Validation Results
 =========================================
 
-err = 2, warn = 0, info = 0, broken links = 0
+err = 2, warn = 71, info = 26, broken links = 1
 $--
 Generated $--. FHIR version $-- for br.gov.saude.ria.fhir#$-- (canonical = https://fhir.saude.gov.br/ria)
- Build Errors : 0 / 0 / 0
+ Build Errors : 1 / 12 / 0
  /home/igor/ria-ig/input/examples/example-RIA-R : 1 / 2 / 2
  /home/igor/ria-ig/input/myig : 0 / 0 / 2
  /home/igor/ria-ig/input/resources/CodeSystem-BRCBO : 0 / 1 / 3
@@ -48,127 +48,225 @@ Generated $--. FHIR version $-- for br.gov.saude.ria.fhir#$-- (canonical = https
 </table>
 
 == n/a ==
+WARNING: ImplementationGuide: The IG's repository has 9 scripts or programs in its root folder (/home/igor/ria-ig): _build.bat, _build.sh, _gencontinuous.bat, _gencontinuous.sh, _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh, genonce.sh. These are accepted for this IG, as recorded in /home/igor/.fhir/fhir-settings.json. Their content hasn't been checked. Note that in a future version of the IG Publisher, the ci-build will refuse to build an IG that has these, whatever you accept here
+WARNING: /home/igor/ria-ig/output/pt-BR/index.xml#/div: The element 'style' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/ria-ig/output/pt-BR/lives.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/ria-ig/output/pt-BR/forms.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/ria-ig/output/index.xml#/div: The element 'style' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/ria-ig/output/lives.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/ria-ig/output/forms.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/ria-ig/output/history.html: This IG generates a page named 'history.html'. That file name is reserved by the publication process, which replaces it with the directory of published versions when the IG is published, so the content generated here will be overwritten and lost. Rename the page to something else (e.g. test-history.html).
+ERROR: pt-BR/Bundle-example-RIA-R.html#/html/body/div/div/div/div/div/div/blockquote/table/tr/td/a at Line 263, column 3316: The link 'Practitioner/012345678912345' for "Practitioner/012345678912345" cannot be resolved
+WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
 
 
 == input/examples/example-RIA-R.json ==
+WARNING: Bundle/example-RIA-R: Bundle.entry[0].resource.subject.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: Bundle/example-RIA-R: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 ERROR: Bundle/example-RIA-R: Bundle.entry[0].resource.section[0].entry[0]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-1 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BRImunobiologicoAdministrado-3.0
+INFORMATION: Bundle/example-RIA-R: Bundle.entry[0].resource.section[0].entry[0]: Detalhes para urn:uuid:transient-1 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRImunobiologicoAdministrado-3.0|1.0.0
 
 
 == input/myig.xml ==
+INFORMATION: Resource: The resource ImplementationGuide/br.gov.saude.ria.fhir could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRCBO.xml ==
+INFORMATION: CodeSystem/BRCBO: CodeSystem.property[0]: Esta propriedade tem apenas um código ('healthcare') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
+INFORMATION: CodeSystem/BRCBO: CodeSystem.property[1]: Esta propriedade tem apenas um código ('regulated') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
+WARNING: Resource: The resource CodeSystem/BRCBO should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRCID10.xml ==
+WARNING: Resource: The resource CodeSystem/BRCID10 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRCategoriaDiagnostico.xml ==
+WARNING: Resource: The resource CodeSystem/BRCategoriaDiagnostico should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRCondicaoMaternal.xml ==
+WARNING: Resource: The resource CodeSystem/BRCondicaoMaternal should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRDose.xml ==
+WARNING: Resource: The resource CodeSystem/BRDose should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BREstrategiaVacinacao.xml ==
+WARNING: Resource: The resource CodeSystem/BREstrategiaVacinacao should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRFabricantePNI.xml ==
+WARNING: Resource: The resource CodeSystem/BRFabricantePNI should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRGrupoAtendimento.xml ==
+INFORMATION: CodeSystem/BRGrupoAtendimento: CodeSystem.property[0]: Esta propriedade tem apenas um código ('Category') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
+WARNING: Resource: The resource CodeSystem/BRGrupoAtendimento should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRImunobiologico.xml ==
+INFORMATION: CodeSystem/BRImunobiologico: CodeSystem.property[0]: Esta propriedade tem apenas um código ('Name') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
+INFORMATION: CodeSystem/BRImunobiologico: CodeSystem.property[1]: Esta propriedade tem apenas um código ('Category') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
+WARNING: Resource: The resource CodeSystem/BRImunobiologico should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRLocalAplicacao.xml ==
+WARNING: Resource: The resource CodeSystem/BRLocalAplicacao should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRPais.xml ==
+WARNING: Resource: The resource CodeSystem/BRPais should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRRegistroOrigem.xml ==
+WARNING: Resource: The resource CodeSystem/BRRegistroOrigem should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRTipoDocumento.xml ==
+WARNING: Resource: The resource CodeSystem/BRTipoDocumento should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRViaAdministracao.xml ==
+WARNING: Resource: The resource CodeSystem/BRViaAdministracao should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/StructureDefinition-BRCID10Avaliado-1.0.xml ==
+WARNING: StructureDefinition.differential.element[20]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0 on Condition.subject is valid constraint on the base because it is not known
+INFORMATION: StructureDefinition/BRCID10Avaliado-1.0: StructureDefinition.snapshot.element[4].binding.extension[0]: O extensão http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 está obsoleto com a nota Use additionalBinding extension or element instead
+WARNING: StructureDefinition/BRCID10Avaliado-1.0: StructureDefinition.snapshot.element[38].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRCID10Avaliado-1.0: StructureDefinition.differential.element[20].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRCID10Avaliado-1.0: StructureDefinition.differential.element[20].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BRCID10Avaliado-1.0: StructureDefinition.snapshot.element[38].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+INFORMATION: Resource: The resource StructureDefinition/BRCID10Avaliado-1.0 could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRCID10Avaliado-1.0'): The Implementation Guide contains no examples for this profile
 
 
 == input/resources/StructureDefinition-BRCondicaoMaternal.xml ==
+INFORMATION: Resource: The resource StructureDefinition/BRCondicaoMaternal could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/StructureDefinition-BRContatoHanseniase.xml ==
+INFORMATION: Resource: The resource StructureDefinition/BRContatoHanseniase could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/StructureDefinition-BREstrategiaVacinacao-1.0.xml ==
+INFORMATION: Resource: The resource StructureDefinition/BREstrategiaVacinacao-1.0 could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/StructureDefinition-BREstrategiaVacinacaoPesquisa-1.0.xml ==
+INFORMATION: Resource: The resource StructureDefinition/BREstrategiaVacinacaoPesquisa-1.0 could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/StructureDefinition-BRGrupoAtendimento.xml ==
+INFORMATION: Resource: The resource StructureDefinition/BRGrupoAtendimento could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/StructureDefinition-BRImunobiologicoAdministrado-3.0.xml ==
 ERROR: Imunobiológico Administrado em Rotina.Immunization.status: Binding http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoEvento-1.0 is not a subset of binding http://hl7.org/fhir/ValueSet/immunization-status|4.0.1 because The codes 'stopped,in-progress,on-hold,preparation,unknown' are not in the base valueset
+WARNING: StructureDefinition.differential.element[15]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0 on Immunization.patient is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[83]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0 on Immunization.performer.actor is valid constraint on the base because it is not known
+WARNING: StructureDefinition/BRImunobiologicoAdministrado-3.0: StructureDefinition.snapshot.element[27].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRImunobiologicoAdministrado-3.0: StructureDefinition.snapshot.element[131].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0'
+WARNING: StructureDefinition/BRImunobiologicoAdministrado-3.0: StructureDefinition.differential.element[15].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRImunobiologicoAdministrado-3.0: StructureDefinition.differential.element[83].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0'
+WARNING: StructureDefinition/BRImunobiologicoAdministrado-3.0: StructureDefinition.differential.element[15].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BRImunobiologicoAdministrado-3.0: StructureDefinition.differential.element[83].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0
+WARNING: StructureDefinition/BRImunobiologicoAdministrado-3.0: StructureDefinition.snapshot.element[27].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BRImunobiologicoAdministrado-3.0: StructureDefinition.snapshot.element[131].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0
+INFORMATION: Resource: The resource StructureDefinition/BRImunobiologicoAdministrado-3.0 could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRImunobiologicoAdministrado-3.0'): The Implementation Guide contains no examples for this profile
 
 
 == input/resources/StructureDefinition-BRRegistroImunobiologicoAdministradoRotina-2.0.json ==
+WARNING: StructureDefinition.differential.element[9]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0 on Composition.subject is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[22]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0 on Composition.author is valid constraint on the base because it is not known
+WARNING: StructureDefinition/BRRegistroImunobiologicoAdministradoRotina-2.0: StructureDefinition.snapshot.element[21].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRRegistroImunobiologicoAdministradoRotina-2.0: StructureDefinition.snapshot.element[38].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: StructureDefinition/BRRegistroImunobiologicoAdministradoRotina-2.0: StructureDefinition.differential.element[9].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRRegistroImunobiologicoAdministradoRotina-2.0: StructureDefinition.differential.element[22].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: StructureDefinition/BRRegistroImunobiologicoAdministradoRotina-2.0: StructureDefinition.differential.element[9].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BRRegistroImunobiologicoAdministradoRotina-2.0: StructureDefinition.differential.element[22].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0
+WARNING: StructureDefinition/BRRegistroImunobiologicoAdministradoRotina-2.0: StructureDefinition.snapshot.element[21].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BRRegistroImunobiologicoAdministradoRotina-2.0: StructureDefinition.snapshot.element[38].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0
+INFORMATION: Resource: The resource StructureDefinition/BRRegistroImunobiologicoAdministradoRotina-2.0 could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRCID10-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BRCID10-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: ValueSet.where(id = 'BRCID10-1.0'): The value set expansion is too large, and only a subset has been displayed
 
 
 == input/resources/ValueSet-BRCategoriaDiagnostico.xml ==
+WARNING: Resource: The resource ValueSet/BRCategoriaDiagnostico should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRCondicaoMaternal-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BRCondicaoMaternal-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRDose-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BRDose-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BREstadoEvento-1.0.xml ==
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[0]: Reference to draft CodeSystem http://hl7.org/fhir/event-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoEvento-1.0|1.0.0
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[1]: Reference to draft CodeSystem http://hl7.org/fhir/event-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoEvento-1.0|1.0.0
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[2]: Reference to draft CodeSystem http://hl7.org/fhir/event-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoEvento-1.0|1.0.0
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[3]: Reference to draft CodeSystem http://hl7.org/fhir/event-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoEvento-1.0|1.0.0
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[4]: Reference to draft CodeSystem http://hl7.org/fhir/event-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoEvento-1.0|1.0.0
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[5]: Reference to draft CodeSystem http://hl7.org/fhir/event-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoEvento-1.0|1.0.0
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[6]: Reference to draft CodeSystem http://hl7.org/fhir/event-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoEvento-1.0|1.0.0
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[7]: Reference to draft CodeSystem http://hl7.org/fhir/event-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoEvento-1.0|1.0.0
+WARNING: Resource: The resource ValueSet/BREstadoEvento-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BREstadoResolucaoDiagnosticoProblema-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BREstadoResolucaoDiagnosticoProblema-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BREstrategiaVacinacao-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BREstrategiaVacinacao-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRFabricanteImunobiologico-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BRFabricanteImunobiologico-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRGrupoAtendimento-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BRGrupoAtendimento-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRImunobiologico-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BRImunobiologico-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRLocalAplicacao-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BRLocalAplicacao-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BROcupacao-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BROcupacao-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: ValueSet.where(id = 'BROcupacao-1.0'): The value set expansion is too large, and only a subset has been displayed
 
 
 == input/resources/ValueSet-BRPais-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BRPais-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRRegistroOrigem.xml ==
+WARNING: Resource: The resource ValueSet/BRRegistroOrigem should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRTipoDocumento-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BRTipoDocumento-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRViaAdministracao-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BRViaAdministracao-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
