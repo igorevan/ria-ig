@@ -56,7 +56,7 @@ WARNING: /home/igor/ria-ig/output/index.xml#/div: The element 'style' is not all
 WARNING: /home/igor/ria-ig/output/lives.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
 WARNING: /home/igor/ria-ig/output/forms.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
 WARNING: /home/igor/ria-ig/output/history.html: This IG generates a page named 'history.html'. That file name is reserved by the publication process, which replaces it with the directory of published versions when the IG is published, so the content generated here will be overwritten and lost. Rename the page to something else (e.g. test-history.html).
-ERROR: pt-BR/Bundle-example-RIA-R.html#/html/body/div/div/div/div/div/div/blockquote/table/tr/td/a at Line 270, column 3316: The link 'Practitioner/012345678912345' for "Practitioner/012345678912345" cannot be resolved
+ERROR: pt-BR/Bundle-example-RIA-R.html#/html/body/div/div/div/div/div/div/blockquote/table/tr/td/a at Line 270, column 3466: The link 'Practitioner/012345678912345' for "Practitioner/012345678912345" cannot be resolved
 WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
 WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
 WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
@@ -66,8 +66,8 @@ WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in 
 == input/examples/example-RIA-R.json ==
 WARNING: Bundle/example-RIA-R: Bundle.entry[0].resource.subject.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
 WARNING: Bundle/example-RIA-R: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
-ERROR: Bundle/example-RIA-R: Bundle.entry[0].resource.section[0].entry[0]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-1 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BRImunobiologicoAdministrado-3.0
-INFORMATION: Bundle/example-RIA-R: Bundle.entry[0].resource.section[0].entry[0]: Detalhes para urn:uuid:transient-1 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRImunobiologicoAdministrado-3.0|1.0.0
+ERROR: Bundle/example-RIA-R: Bundle.entry[0].resource.section[0].entry[0]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:7bc794ca-15d1-47f0-8a05-3ccf9ac69d31 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BRImunobiologicoAdministrado-3.0
+INFORMATION: Bundle/example-RIA-R: Bundle.entry[0].resource.section[0].entry[0]: Detalhes para urn:uuid:7bc794ca-15d1-47f0-8a05-3ccf9ac69d31 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRImunobiologicoAdministrado-3.0|1.0.0
 
 
 == input/myig.xml ==

@@ -12,10 +12,10 @@
   "timestamp": "2024-04-01T14:59:51.283-03:00",
   "entry": [
     {
-      "fullUrl": "urn:uuid:transient-0",
+      "fullUrl": "urn:uuid:8ff27037-b95e-404a-a31e-daf5d30f2243",
       "resource": {
         "resourceType": "Composition",
-        "id": "transient-0",
+        "id": "8ff27037-b95e-404a-a31e-daf5d30f2243",
         "meta": {
           "profile": [
             "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRegistroImunobiologicoAdministradoRotina-2.0"
@@ -50,7 +50,7 @@
           {
             "entry": [
               {
-                "reference": "urn:uuid:transient-1"
+                "reference": "urn:uuid:7bc794ca-15d1-47f0-8a05-3ccf9ac69d31"
               }
             ]
           }
@@ -58,10 +58,10 @@
       }
     },
     {
-      "fullUrl": "urn:uuid:transient-1",
+      "fullUrl": "urn:uuid:7bc794ca-15d1-47f0-8a05-3ccf9ac69d31",
       "resource": {
         "resourceType": "Immunization",
-        "id": "transient-1",
+        "id": "7bc794ca-15d1-47f0-8a05-3ccf9ac69d31",
         "meta": {
           "profile": [
             "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRImunobiologicoAdministrado-3.0"
@@ -167,7 +167,7 @@
         ],
         "reasonReference": [
           {
-            "reference": "urn:uuid:transient-2"
+            "reference": "urn:uuid:7acfb100-4300-47f7-8ad7-f6d10ee2c0cc"
           }
         ],
         "protocolApplied": [
@@ -185,7 +185,6 @@
                 }
               },
               {
-                "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstrategiaVacinacaoPesquisa-1.0",
                 "extension": [
                   {
                     "url": "numeroProtocoloEstudoANVISA",
@@ -199,7 +198,8 @@
                     "url": "numeroRegistroVacinaAnvisa",
                     "valueString": "WWZZJJWIBF"
                   }
-                ]
+                ],
+                "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstrategiaVacinacaoPesquisa-1.0"
               }
             ],
             "doseNumberString": "1"
@@ -208,10 +208,10 @@
       }
     },
     {
-      "fullUrl": "urn:uuid:transient-2",
+      "fullUrl": "urn:uuid:7acfb100-4300-47f7-8ad7-f6d10ee2c0cc",
       "resource": {
-        "id": "transient-2",
         "resourceType": "Condition",
+        "id": "7acfb100-4300-47f7-8ad7-f6d10ee2c0cc",
         "meta": {
           "lastUpdated": "2024-03-30T14:59:51.283-03:00",
           "profile": [
